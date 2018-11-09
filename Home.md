@@ -12,3 +12,5 @@
 * Controller mappings
 * All components set to scan via Annotations
 
+## @SpringBootApplication
+SpringApplication.run(App.class, args)
