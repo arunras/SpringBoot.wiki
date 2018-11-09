@@ -13,4 +13,6 @@
 * All components set to scan via Annotations
 
 ## @SpringBootApplication
+```java
 SpringApplication.run(App.class, args)
+```
