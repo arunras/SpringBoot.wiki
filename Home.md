@@ -1,4 +1,8 @@
 ## Why Spring Boot?
+**Spring Boot** is a framework that bootstraps a Java Application without XML configuration that come with a typical Spring Framework. With **Spring Boot**, we can create an application that bundles all dependencies and its servlet container so it doesn't require a traditional `WAR` deployment.
+
+
+## Why Spring Boot?
 * Rapid application development
 * Removes much of the boilerplate code of just getting an app and run
 * Cloud native ready but runs in traditional environment
