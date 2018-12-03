@@ -24,3 +24,6 @@ Spring Boot Features:
 ```java
 SpringApplication.run(App.class, args)
 ```
+
+## Auto-Configuration
+**Auto-Configuration** attempts to automatically configure Spring Application based on the dependencies you have added.
